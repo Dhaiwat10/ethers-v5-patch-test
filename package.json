@@ -1,0 +1,15 @@
+{
+  "name": "ethersv5-monkeypatch-test",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@ensdomains/ethers-patch-v5": "^0.0.4",
+    "ethers": "5"
+  }
+}
